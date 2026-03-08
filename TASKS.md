@@ -8,61 +8,61 @@
 ## P0 Tasks
 
 ### Project setup
-- [ ] Create repository structure
-- [ ] Add backend FastAPI app skeleton
-- [ ] Add frontend React + TypeScript app skeleton
-- [ ] Add `.env.example`
-- [ ] Add requirements file for backend
+- [x] Create repository structure
+- [x] Add backend FastAPI app skeleton
+- [x] Add frontend React + TypeScript app skeleton
+- [x] Add `.env.example`
+- [x] Add requirements file for backend
 
 ### Backend domain
-- [ ] Define data models for chat, order, shipping, refund
-- [ ] Add mock order data
-- [ ] Add mock shipping data
-- [ ] Add refund eligibility rules
+- [x] Define data models for chat, order, shipping, refund
+- [x] Add mock order data
+- [x] Add mock shipping data
+- [x] Add refund eligibility rules
 
 ### Tools
-- [ ] Implement `get_order`
-- [ ] Implement `check_shipping_status`
-- [ ] Implement `get_refund_eligibility`
-- [ ] Implement `submit_refund_request`
+- [x] Implement `get_order`
+- [x] Implement `check_shipping_status`
+- [x] Implement `get_refund_eligibility`
+- [x] Implement `submit_refund_request`
 
 ### Agent
-- [ ] Implement basic agent loop
-- [ ] Add tool definitions for the model
-- [ ] Add tool execution layer
-- [ ] Add final response synthesis
-- [ ] Add escalation path
+- [x] Implement basic agent loop
+- [x] Add tool definitions for the model
+- [x] Add tool execution layer
+- [x] Add final response synthesis
+- [x] Add escalation path
 
 ### API
-- [ ] Implement `POST /chat`
-- [ ] Implement `GET /health`
+- [x] Implement `POST /chat`
+- [x] Implement `GET /health`
 
 ### Frontend client
-- [ ] Create simple chat screen
-- [ ] Add message list UI
-- [ ] Add input field and send action
-- [ ] Add loading state
-- [ ] Add escalation state handling
-- [ ] Connect frontend to backend
+- [x] Create simple chat screen
+- [x] Add message list UI
+- [x] Add input field and send action
+- [x] Add loading state
+- [x] Add escalation state handling
+- [x] Connect frontend to backend
 
 ### Demo readiness
-- [ ] Verify order status flow works end to end
-- [ ] Verify refund flow works end to end
-- [ ] Verify escalation flow works end to end
+- [x] Verify order status flow works end to end
+- [x] Verify refund flow works end to end
+- [x] Verify escalation flow works end to end
 
 ## P1 Tasks
 
 ### Reliability
-- [ ] Ensure business rules are handled outside the LLM
-- [ ] Add guardrails for unsupported requests
-- [ ] Add fallback response for tool failures
+- [x] Ensure business rules are handled outside the LLM
+- [x] Add guardrails for unsupported requests
+- [x] Add fallback response for tool failures
 - [ ] Log tools used in each response
 
 ### Evaluation
-- [ ] Add 5 to 10 eval cases
-- [ ] Check correct tool selection
-- [ ] Check escalation behavior
-- [ ] Check refund policy correctness
+- [x] Add 5 to 10 eval cases
+- [x] Check correct tool selection
+- [x] Check escalation behavior
+- [x] Check refund policy correctness
 
 ### Documentation
 - [ ] Write architecture overview

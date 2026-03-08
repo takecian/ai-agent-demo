@@ -135,14 +135,12 @@ The frontend will run at:
 
 Copy `.env.example` to `.env` and set:
 
-- `OPENAI_API_KEY`
-- `OPENAI_MODEL`
+- `MODEL`
 - `VITE_API_BASE_URL`
 
 Example:
 
-    OPENAI_API_KEY=your_api_key_here
-    OPENAI_MODEL=gpt-4.1
+    MODEL=gpt-4.1
     VITE_API_BASE_URL=http://localhost:8000
 
 ## Evaluation
