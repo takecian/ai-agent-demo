@@ -65,9 +65,9 @@
 - [x] Check refund policy correctness
 
 ### Documentation
-- [ ] Write architecture overview
-- [ ] Write demo walkthrough
-- [ ] Add screenshots or demo notes
+- [x] Write architecture overview
+- [x] Write demo walkthrough
+- [x] Add screenshots or demo notes
 
 ## P2 Tasks
 

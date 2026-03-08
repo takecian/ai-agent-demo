@@ -14,3 +14,6 @@ Do not build a generic multi-agent framework. Build only what is necessary for t
 
 ## Decision 5
 Prioritize trust and clarity over feature breadth.
+
+## Decision 6
+Support local execution via Ollama (`qwen3` or similar local models) to ensure the demo is completely self-contained, avoiding dependencies on network conditions or arbitrary cloud API key limitations during an interview scenario.
